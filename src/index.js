@@ -20,4 +20,5 @@ function inflate(balloon) {
 
 window.addEventListener('keydown', event => {
     console.log(inflate(balloon));
+    console.log('Runs success');
 })
